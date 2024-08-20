@@ -15,3 +15,10 @@ Review the staged artifacts and when ready to release to maven central use the f
     * STAGING_REPOSITORY_ID -> This can be found in the original build that was used to stage the artifacts.
         * Look for the following in the `Console Output`: `Created staging repository with ID "jakartaservletjsp-1032"`, the `jakartaservletjsp-1032` in the example is the value to be used for the `STAGING_REPOSITORY_ID`.
 * Once the job is complete the artifacts will eventually we searchable on Maven Central: https://central.sonatype.com/artifact/jakarta.servlet.jsp.jstl/jakarta.servlet.jsp.jstl-api/versions
+
+Once the artifacts are released to Maven central there is some additional work to be done to finish the release.
+1) Create a release in GitHub: https://github.com/jakartaee/tags/releases
+2) Update the following page:https://jakarta.ee/specifications/tags/3.0/ (If the release was for Jakarta Tags 3.0) by creating a PR here: https://github.com/jakartaee/specifications, an example: https://github.com/jakartaee/specifications/pull/770.
+3) Merge the 3.0.x (3.0.1, 3.0.2...) branch into the 3.x branch. Once merged delete the 3.0.x branch created by the build process.
+4) Create a release here: https://projects.eclipse.org/projects/ee4j.jstl
+5) Update this wiki with any changes that are necessary!

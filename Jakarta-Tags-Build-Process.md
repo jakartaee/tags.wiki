@@ -4,8 +4,8 @@ The jobs for Jakarta Tags can be found [here](https://ci.eclipse.org/jstl/) and 
 
 To build and stage the Jakarta Tags API use the following job: [1_jstl-api-build-and-stage](https://ci.eclipse.org/jstl/job/1_jstl-api-build-and-stage/). 
 * Click "Build with Parameters" and fill in the following parameters:
-  * RELEASE_VERSION -> This is the version we want to stage. The default value is from the pom.xml, if the pom.xml lists 3.0.0-SNAPSHOT then the release built will be 3.0.1. Ensure the pom.xml has the correct version or specify the version in this property.
-  * NEXT_VERSION -> This is the next version. The default value is a +2 increment of what is currently in the pom.xml. If 3.0.0-SNAPSHOT is listed in the pom.xml then the next version would be 3.0.2.
+  * RELEASE_VERSION -> This is the version we want to stage. The default value is from the pom.xml, if the pom.xml lists 3.0.0-SNAPSHOT then the release built will be 3.0.0. Ensure the pom.xml has the correct version or specify the version in this property.
+  * NEXT_VERSION -> This is the next version. The default value is a +1 increment of what is currently in the pom.xml. If 3.0.0-SNAPSHOT is listed in the pom.xml then the next version would be 3.0.1.
   * BRANCH -> The default is `master`, if we want to build the `3.x` branch then we should specify `3.x` in this property.
   * Several other options are self-describing.
 * Click "Build", once completed the artifacts from the build will be deployed to the [staging repo](https://jakarta.oss.sonatype.org/content/repositories/staging/jakarta/servlet/jsp/jstl/jakarta.servlet.jsp.jstl-api/).
